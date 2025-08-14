@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "xx+2lLgrcbc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\osiam\\Desktop\\DGA - Prueba Tecnica 1\\DGA - Prueba Tecnica\\API.PruebaTecnica1\\API.PruebaTecnica1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\osiam\\.nuget\\packages\\microsoft.openapi\\1.6.23\\microsoft.openapi.1.6.23.nupkg.sha512",
+    "C:\\Users\\osiam\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\9.0.3\\swashbuckle.aspnetcore.swagger.9.0.3.nupkg.sha512",
+    "C:\\Users\\osiam\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\9.0.3\\swashbuckle.aspnetcore.swaggergen.9.0.3.nupkg.sha512",
+    "C:\\Users\\osiam\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\9.0.3\\swashbuckle.aspnetcore.swaggerui.9.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

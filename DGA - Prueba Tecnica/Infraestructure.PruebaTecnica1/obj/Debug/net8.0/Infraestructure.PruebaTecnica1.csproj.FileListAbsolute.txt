@@ -1,0 +1,11 @@
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.deps.json
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.AssemblyInfoInputs.cache
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.AssemblyInfo.cs
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.csproj.CoreCompileInputs.cache
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\refint\Infraestructure.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\ref\Infraestructure.PruebaTecnica1.dll
