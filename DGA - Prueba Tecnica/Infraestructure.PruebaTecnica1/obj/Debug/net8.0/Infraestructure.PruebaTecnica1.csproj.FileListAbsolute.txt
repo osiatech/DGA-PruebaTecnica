@@ -9,3 +9,10 @@ C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructu
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\refint\Infraestructure.PruebaTecnica1.dll
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.pdb
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\ref\Infraestructure.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.csproj.AssemblyReference.cache
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.sourcelink.json
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.runtimeconfig.json
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\bin\Debug\net8.0\Domain.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\bin\Debug\net8.0\Domain.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraest.3EBA052E.Up2Date
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Infraestructure.PruebaTecnica1\obj\Debug\net8.0\Infraestructure.PruebaTecnica1.genruntimeconfig.cache

@@ -1,5 +1,9 @@
 
 
+using Infraestructure.PruebaTecnica1.Context;
+using InversionOfControl.PruebaTecnica1.Dependencies;
+
+
 namespace API.PruebaTecnica1
 {
     public class Program
@@ -16,7 +20,13 @@ namespace API.PruebaTecnica1
             builder.Services.AddSwaggerGen();
 
 
+            var connectionStrings = builder.Configuration.GetConnectionString("PruebaTecnica1Context");
+            builder.Services.AddSqlServer<PruebaTecnica1Context>(connectionStrings);
 
+
+            //Project dependencies
+            builder.Services.AddClienteDependency();
+            builder.Services.AddClienteDependency();
 
 
             var app = builder.Build();
@@ -36,8 +46,6 @@ namespace API.PruebaTecnica1
 
 
             app.Run();
-
-
         }
     }
 }

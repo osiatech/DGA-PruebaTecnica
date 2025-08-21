@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "API.PruebaTecnica1\\API.PruebaTecnica1.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Frotend.PruebaTecnica1\\Frotend.PruebaTecnica1.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

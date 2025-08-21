@@ -7,9 +7,16 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
     <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="9.0.3" />
     <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="9.0.3" />
     <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="9.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Application.PruebaTecnica1\Application.PruebaTecnica1.csproj" />
+    <ProjectReference Include="..\Infraestructure.PruebaTecnica1\Infraestructure.PruebaTecnica1.csproj" />
+    <ProjectReference Include="..\InversionOfControl.PruebaTecnica1\InversionOfControl.PruebaTecnica1.csproj" />
   </ItemGroup>
 
 </Project>

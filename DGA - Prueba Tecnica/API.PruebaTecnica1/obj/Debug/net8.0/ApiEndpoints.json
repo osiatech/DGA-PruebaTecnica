@@ -1,5 +1,111 @@
 [
   {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "DeleteCliente",
+    "RelativePath": "api/Cliente/DeleteCliente",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteDtoDelete",
+        "Type": "Application.PruebaTecnica1.DTOs.Cliente.ClienteDtoDelete",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "DeleteClienteByClienteId",
+    "RelativePath": "api/Cliente/DeleteClienteByClienteId",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdCliente",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "GetAllClientes",
+    "RelativePath": "api/Cliente/GetAllClientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "GetClienteByClienteId",
+    "RelativePath": "api/Cliente/GetClienteByClienteId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdCliente",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "GetClienteById",
+    "RelativePath": "api/Cliente/GetClienteById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "SaveCliente",
+    "RelativePath": "api/Cliente/SaveCliente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteDtoSave",
+        "Type": "Application.PruebaTecnica1.DTOs.Cliente.ClienteDtoSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Cliente.ClienteController",
+    "Method": "UpdateCliente",
+    "RelativePath": "api/Cliente/UpdateCliente",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteDtoUpdate",
+        "Type": "Application.PruebaTecnica1.DTOs.Cliente.ClienteDtoUpdate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "API.PruebaTecnica1.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",

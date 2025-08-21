@@ -9,3 +9,10 @@ C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.P
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\obj\Debug\net8.0\refint\Application.PruebaTecnica1.dll
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\obj\Debug\net8.0\Application.PruebaTecnica1.pdb
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\obj\Debug\net8.0\ref\Application.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\bin\Debug\net8.0\Domain.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\bin\Debug\net8.0\Domain.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\obj\Debug\net8.0\Application.PruebaTecnica1.csproj.AssemblyReference.cache
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\obj\Debug\net8.0\Application.PruebaTecnica1.sourcelink.json
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Application.PruebaTecnica1\obj\Debug\net8.0\Applicat.EC5851B3.Up2Date

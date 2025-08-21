@@ -9,3 +9,4 @@ C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Domain.Prueba
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Domain.PruebaTecnica1\obj\Debug\net8.0\refint\Domain.PruebaTecnica1.dll
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Domain.PruebaTecnica1\obj\Debug\net8.0\Domain.PruebaTecnica1.pdb
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Domain.PruebaTecnica1\obj\Debug\net8.0\ref\Domain.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\Domain.PruebaTecnica1\obj\Debug\net8.0\Domain.PruebaTecnica1.sourcelink.json

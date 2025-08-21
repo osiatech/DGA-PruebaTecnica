@@ -1,3 +1,5 @@
+
+
 namespace Frotend.PruebaTecnica1.Models
 {
     public class ErrorViewModel

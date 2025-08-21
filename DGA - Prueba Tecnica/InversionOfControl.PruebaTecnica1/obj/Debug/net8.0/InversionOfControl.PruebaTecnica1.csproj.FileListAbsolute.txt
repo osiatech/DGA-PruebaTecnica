@@ -9,3 +9,12 @@ C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfCo
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\obj\Debug\net8.0\refint\InversionOfControl.PruebaTecnica1.dll
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\obj\Debug\net8.0\InversionOfControl.PruebaTecnica1.pdb
 C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\obj\Debug\net8.0\ref\InversionOfControl.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\bin\Debug\net8.0\Application.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\bin\Debug\net8.0\Domain.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.dll
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\bin\Debug\net8.0\Application.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\bin\Debug\net8.0\Infraestructure.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\bin\Debug\net8.0\Domain.PruebaTecnica1.pdb
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\obj\Debug\net8.0\InversionOfControl.PruebaTecnica1.csproj.AssemblyReference.cache
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\obj\Debug\net8.0\InversionOfControl.PruebaTecnica1.sourcelink.json
+C:\Users\osiam\Desktop\DGA - Prueba Tecnica 1\DGA - Prueba Tecnica\InversionOfControl.PruebaTecnica1\obj\Debug\net8.0\Inversio.EF04DA2E.Up2Date
