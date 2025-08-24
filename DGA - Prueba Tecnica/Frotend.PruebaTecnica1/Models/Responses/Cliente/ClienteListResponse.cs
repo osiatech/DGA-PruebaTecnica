@@ -10,6 +10,7 @@ namespace Frotend.PruebaTecnica1.Models.Responses.Cliente
         {
             this.Success = true;
         }
+
         public bool Success { get; set; }
         public string Message { get; set; }
         public List<ClienteViewResult> Data { get; set; }

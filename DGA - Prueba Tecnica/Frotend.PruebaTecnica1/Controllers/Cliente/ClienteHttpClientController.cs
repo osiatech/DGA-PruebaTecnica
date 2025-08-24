@@ -4,10 +4,9 @@ using Application.PruebaTecnica1.Contracts;
 using Application.PruebaTecnica1.DTOs.Cliente;
 using Frotend.PruebaTecnica1.Models.Responses.Base;
 using Frotend.PruebaTecnica1.Models.Responses.Cliente;
+using Frotend.PruebaTecnica1.Models.Responses.Producto;
 using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
-using System.Text.Json.Serialization;
-using static System.Net.WebRequestMethods;
 
 namespace Frotend.PruebaTecnica1.Controllers.Cliente
 {
@@ -66,34 +65,34 @@ namespace Frotend.PruebaTecnica1.Controllers.Cliente
             ClienteDetailsResponse clienteDetailsResponse = new ClienteDetailsResponse();
 
 
-            using(var httpClient = new HttpClient(this.httpClientHandler))
+            using (var httpClient = new HttpClient(this.httpClientHandler))
             {
                 var url = $"https://localhost:7104/api/Cliente/GetClienteById?id={id}";
 
-
                 using (var serverResponse = httpClient.GetAsync(url).Result)
                 {
-                    if(serverResponse.IsSuccessStatusCode)
+                    if (serverResponse.IsSuccessStatusCode)
                     {
                         string apiResponse = serverResponse.Content.ReadAsStringAsync().Result;
                         clienteDetailsResponse = JsonConvert.DeserializeObject<ClienteDetailsResponse>(apiResponse);
 
-                        if(!clienteDetailsResponse.Success)
+                        if (clienteDetailsResponse.Success)
                         {
-                            ViewBag.Message = clienteDetailsResponse.Success;
-                            return View();
-                        }else
-                        {
-                            clienteDetailsResponse.Message = "Error al conectarse a la API";
                             ViewBag.Message = clienteDetailsResponse.Message;
-                            return View();
+                            return View(clienteDetailsResponse.Data);
                         }
+                    }
+                    else
+                    {
+                        clienteDetailsResponse.Message = "Error al Conectarse a la API";
+                        ViewBag.Message = clienteDetailsResponse.Message;
+                        return View();
                     }
                 }
             }
-
             return View(clienteDetailsResponse.Data);
         }
+
 
 
         // GET: ClienteHttpClienteController/Create
@@ -192,18 +191,16 @@ namespace Frotend.PruebaTecnica1.Controllers.Cliente
         {
             BaseResponse baseResponse = new BaseResponse();
 
-
             try
             {
                 using(var httpClient = new HttpClient(this.httpClientHandler))
                 {
                     var url = "https://localhost:7104/api/Cliente/UpdateCliente";
 
+                    StringContent stringContent = new StringContent(JsonConvert.SerializeObject(clienteDtoUpdate), System.Text.Encoding.UTF8, "application/json");
 
-                    StringContent stringContent = new StringContent(JsonConvert.SerializeObject(clienteDtoUpdate), System.Text.Encoding.UTF8,"application/json");
 
-
-                    using (var serverResponse = httpClient.PostAsync(url, stringContent).Result)
+                    using (var serverResponse = httpClient.PutAsync(url, stringContent).Result)
                     {
                         if(serverResponse.IsSuccessStatusCode)
                         {
@@ -214,16 +211,16 @@ namespace Frotend.PruebaTecnica1.Controllers.Cliente
                             if(baseResponse.Success)
                             {
                                 ViewBag.Message = baseResponse.Message;
-                                return View();
+                                return RedirectToAction(nameof(Index));
                             }
-                        }else
+                        }
+                        else
                         {
                             baseResponse.Success = false;
                             baseResponse.Message = "Error al conectarse a la API";
                             ViewBag.Message = baseResponse.Message;
                         }
                     }
-
                 }
                 return RedirectToAction(nameof(Index));
             }

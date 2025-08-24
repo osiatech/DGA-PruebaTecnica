@@ -1,4 +1,6 @@
-﻿using Application.PruebaTecnica1.Contracts;
+﻿
+
+using Application.PruebaTecnica1.Contracts;
 using Application.PruebaTecnica1.DTOs.Cliente;
 using Microsoft.AspNetCore.Mvc;
 
@@ -11,7 +13,7 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         private readonly IClienteService clienteService;
 
 
-        public ClienteController(IClienteService clienteService) //DIP
+        public ClienteController(IClienteService clienteService) // DIP
         {
             this.clienteService = clienteService;
         }
@@ -21,14 +23,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         public IActionResult GetAllClientes()
         {
             var serviceResult = clienteService.GetAll();
-
-            if (!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            } else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
 
         }
 
@@ -37,15 +33,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         public IActionResult GetClienteById(int id)
         {
             var serviceResult = clienteService.GetById(id);
-
-            if (!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            }
-            else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
         }
 
 
@@ -53,14 +42,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         public IActionResult GetClienteByClienteId(int IdCliente)
         {
             var serviceResult = clienteService.GetClienteByClienteId(IdCliente);
-
-            if (!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            } else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
         }
 
 
@@ -69,13 +52,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         {
             var serviceResult = clienteService.Save(clienteDtoSave);
 
-            if (!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            } else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
         }
 
 
@@ -83,14 +61,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         public IActionResult UpdateCliente([FromBody] ClienteDtoUpdate clienteDtoUpdate)
         {
             var serviceResult = clienteService.Update(clienteDtoUpdate);
-
-            if (!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            } else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
         }
 
 
@@ -98,14 +70,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         public IActionResult DeleteCliente(ClienteDtoDelete clienteDtoDelete)
         {
             var serviceResult = clienteService.Delete(clienteDtoDelete);
-
-            if (!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            } else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
         }
 
 
@@ -113,13 +79,8 @@ namespace API.PruebaTecnica1.Controllers.Cliente
         public IActionResult DeleteClienteByClienteId(int IdCliente)
         {
             var serviceResult = clienteService.DeleteClienteByClienteId(IdCliente);
-            if(!serviceResult.Success)
-            {
-                return BadRequest(serviceResult);
-            }else
-            {
-                return Ok(serviceResult);
-            }
+            if(!serviceResult.Success) { return BadRequest(serviceResult); }
+            else { return Ok(serviceResult); }
         }
     }
 }

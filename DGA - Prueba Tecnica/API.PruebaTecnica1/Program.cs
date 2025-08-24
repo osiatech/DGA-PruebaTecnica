@@ -26,7 +26,7 @@ namespace API.PruebaTecnica1
 
             //Project dependencies
             builder.Services.AddClienteDependency();
-            builder.Services.AddClienteDependency();
+            builder.Services.AddProductoDependency();
 
 
             var app = builder.Build();
@@ -49,6 +49,3 @@ namespace API.PruebaTecnica1
         }
     }
 }
-
-
-

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Frotend.PruebaTecnica1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4500ac1ce73945d3292ffa9d07b7db20b803e1ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c276ec20ea1b23bb2a8e0ee8affa0369e0e019f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Frotend.PruebaTecnica1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Frotend.PruebaTecnica1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

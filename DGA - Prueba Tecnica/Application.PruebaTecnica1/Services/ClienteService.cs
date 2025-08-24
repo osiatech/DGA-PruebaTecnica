@@ -6,11 +6,6 @@ using Application.PruebaTecnica1.DTOs.Cliente;
 using Domain.DGA.Entities;
 using Infraestructure.PruebaTecnica1.Context;
 using Infraestructure.PruebaTecnica1.Interfaces;
-using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.Logging;
-using System.Net.Http.Headers;
-using System.Reflection;
 
 namespace Application.PruebaTecnica1.Services
 {
@@ -41,9 +36,8 @@ namespace Application.PruebaTecnica1.Services
                     IdCliente = clienteDtoDelete.IdCliente
                 };
                 this.clienteRepository.Delete(cliente);
-                serviceResult.Data = cliente;
+                serviceResult.Data = clienteDtoDelete; // only id property
                 serviceResult.Message = "Cliente Deleted Successfully";
-
             }
             catch(Exception exception)
             {
@@ -155,14 +149,14 @@ namespace Application.PruebaTecnica1.Services
 
             try
             {
-                Cliente cliente = new Cliente()
+                Cliente clienteToSave = new Cliente()
                 {
                     NombreCompleto = clienteDtoSave.NombreCompleto,
                     Email = clienteDtoSave.Email,
                     Telefono = clienteDtoSave.Telefono
                 };
-                this.clienteRepository.Save(cliente);
-                serviceResult.Data = cliente;
+                this.clienteRepository.Save(clienteToSave);
+                serviceResult.Data = clienteToSave;
                 serviceResult.Message = "Cliente Saved Successfully";
             }
             catch(Exception exception)
@@ -177,20 +171,20 @@ namespace Application.PruebaTecnica1.Services
 
         public ServiceResult Update(ClienteDtoUpdate clienteDtoUpdate)
         {
-            //ServiceResult serviceResult = new ServiceResult();
+            //ServiceResult serviceResult = new ServiceResult(); // IT WAS INJECTED
 
             try
             {
-                Cliente cliente = new Cliente()
+                Cliente clienteToUpdate = new Cliente()
                 {
                     IdCliente = clienteDtoUpdate.IdCliente,
                     NombreCompleto = clienteDtoUpdate.NombreCompleto,
                     Email = clienteDtoUpdate.Email,
                     Telefono = clienteDtoUpdate.Telefono
                 };
-                var clienteFound = dbContext.Clientes.Find(cliente.IdCliente);
-                this.clienteRepository.Update(cliente);
-                serviceResult.Data = cliente;
+                var clienteFound = this.dbContext.Clientes.Find(clienteToUpdate.IdCliente);
+                this.clienteRepository.Update(clienteToUpdate);
+                serviceResult.Data = clienteToUpdate;
                 serviceResult.Message = "Cliente Updated Successfully";
             }
             catch(Exception exception)

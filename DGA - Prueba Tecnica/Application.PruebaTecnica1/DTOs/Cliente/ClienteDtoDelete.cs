@@ -8,10 +8,5 @@ namespace Application.PruebaTecnica1.DTOs.Cliente
     {
         [Key]
         public int IdCliente { get; set; }
-
-        public static implicit operator ClienteDtoDelete(Domain.DGA.Entities.Cliente v)
-        {
-            throw new NotImplementedException();
-        }
     }
 }

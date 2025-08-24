@@ -18,16 +18,18 @@ namespace Infraestructure.PruebaTecnica1.Repositories
             this.dbContext = dbContext;
         }
 
+
         public List<Cliente> GetClienteByClienteId(int IdCliente)
         {
-            var clienteToGet = this.dbContext.Clientes.Where(cliente => cliente.IdCliente == IdCliente).ToList();
-            return clienteToGet;
+            var cliente = this.dbContext.Clientes.Where(cliente => cliente.IdCliente == IdCliente).ToList();
+            return cliente;
         }
 
 
         public override List<Cliente> GetEntities()
         {
-            return this.dbContext.Clientes.ToList();
+            var clientes = this.dbContext.Clientes.ToList();
+            return clientes;
         }
 
 
@@ -41,11 +43,9 @@ namespace Infraestructure.PruebaTecnica1.Repositories
         public override void Update(Cliente entity)
         {
             var clienteToUpdate = base.GetEntity(entity.IdCliente);
-
             clienteToUpdate.NombreCompleto = entity.NombreCompleto;
             clienteToUpdate.Email = entity.Email;
             clienteToUpdate.Telefono = entity.Telefono;
-
             dbContext.Clientes.Update(clienteToUpdate);
             dbContext.SaveChanges();
         }
@@ -54,16 +54,16 @@ namespace Infraestructure.PruebaTecnica1.Repositories
         public override void Delete(Cliente entity)
         {
             var clienteToDelete = base.GetEntity(entity.IdCliente);
-
             clienteToDelete.IdCliente = entity.IdCliente;
-
             this.dbContext.Clientes.Remove(clienteToDelete);
             this.dbContext.SaveChanges();
         }
 
+
         public int DeleteClienteByClienteId(int IdCliente)
         {
-           return this.dbContext.Clientes.Where(cliente => cliente.IdCliente == IdCliente).ExecuteDelete();
+            var clienteToDelete = this.dbContext.Clientes.Where(cliente => cliente.IdCliente == IdCliente).ExecuteDelete();
+            return clienteToDelete;
         }
     }
 }

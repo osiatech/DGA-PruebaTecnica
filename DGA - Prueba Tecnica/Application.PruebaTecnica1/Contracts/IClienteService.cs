@@ -2,7 +2,6 @@
 
 using Application.PruebaTecnica1.Core;
 using Application.PruebaTecnica1.DTOs.Cliente;
-using Domain.DGA.Entities;
 
 namespace Application.PruebaTecnica1.Contracts
 {

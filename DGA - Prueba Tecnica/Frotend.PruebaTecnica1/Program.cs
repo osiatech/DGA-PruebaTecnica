@@ -25,6 +25,7 @@ namespace Frotend.PruebaTecnica1
 
             // Project dependencies
             builder.Services.AddClienteDependency();
+            builder.Services.AddProductoDependency();
 
 
             var app = builder.Build();

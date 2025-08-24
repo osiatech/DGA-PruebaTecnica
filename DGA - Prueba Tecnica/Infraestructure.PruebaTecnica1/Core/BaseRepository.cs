@@ -24,7 +24,6 @@ namespace Infraestructure.PruebaTecnica1.Core
         }
 
 
-
         public virtual List<TEntity> GetEntities()
         {
             return this.entities.ToList();

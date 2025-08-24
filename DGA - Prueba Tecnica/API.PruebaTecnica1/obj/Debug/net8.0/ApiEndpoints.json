@@ -106,9 +106,115 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "API.PruebaTecnica1.Controllers.WeatherForecastController",
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "DeleteProductoById",
+    "RelativePath": "api/Producto/DeleteProductoById",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productoDtoDelete",
+        "Type": "Application.PruebaTecnica1.DTOs.Producto.ProductoDtoDelete",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "DeleteProductoByProductoId",
+    "RelativePath": "api/Producto/DeleteProductoByProductoId",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "GetAllProductos",
+    "RelativePath": "api/Producto/GetAllProductos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "GetProductoById",
+    "RelativePath": "api/Producto/GetProductoById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "GetProductoByProductoId",
+    "RelativePath": "api/Producto/GetProductoByProductoId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "SaveProducto",
+    "RelativePath": "api/Producto/SaveProducto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productoDtoSave",
+        "Type": "Application.PruebaTecnica1.DTOs.Producto.ProductoDtoSave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Producto.ProductoController",
+    "Method": "UpdateProducto",
+    "RelativePath": "api/Producto/UpdateProducto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productoDtoUpdate",
+        "Type": "Application.PruebaTecnica1.DTOs.Producto.ProductoDtoUpdate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.PruebaTecnica1.Controllers.Core.WeatherForecastController",
     "Method": "Get",
-    "RelativePath": "WeatherForecast",
+    "RelativePath": "WeatherForecast/GetWeatherForecast",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

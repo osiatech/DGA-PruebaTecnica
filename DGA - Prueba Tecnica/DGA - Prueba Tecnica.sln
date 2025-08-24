@@ -27,6 +27,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Frotend.PruebaTecnica1", "F
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontend", "Frontend", "{1E87362E-0C59-42BA-9201-D3C6B4017B8B}"
 EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "vue.js_frontend.pruebatecnica1", "Vue.js_Frontend.PruebaTecnica1\vue.js_frontend.pruebatecnica1.esproj", "{9381A83E-9092-C72F-7B07-646168822603}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Vue.js-Frontend", "Vue.js-Frontend", "{0C51971F-0C7C-4C42-80DF-BC708AD7BDD3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -57,6 +61,12 @@ Global
 		{C3F6B1F9-0B9A-4745-AE70-EDA2244F004E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C3F6B1F9-0B9A-4745-AE70-EDA2244F004E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C3F6B1F9-0B9A-4745-AE70-EDA2244F004E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9381A83E-9092-C72F-7B07-646168822603}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9381A83E-9092-C72F-7B07-646168822603}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9381A83E-9092-C72F-7B07-646168822603}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{9381A83E-9092-C72F-7B07-646168822603}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9381A83E-9092-C72F-7B07-646168822603}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9381A83E-9092-C72F-7B07-646168822603}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -68,6 +78,7 @@ Global
 		{0F067D4D-028B-425E-ADCC-6AC680C5E382} = {D7A58494-DA6E-4D9C-BEF0-981E1E5A9D74}
 		{0C9A2BED-83A4-4AE9-AF25-F5527616AC58} = {22B27CA4-82CF-4296-A1CA-C3C26389E106}
 		{C3F6B1F9-0B9A-4745-AE70-EDA2244F004E} = {1E87362E-0C59-42BA-9201-D3C6B4017B8B}
+		{9381A83E-9092-C72F-7B07-646168822603} = {0C51971F-0C7C-4C42-80DF-BC708AD7BDD3}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {98AA97E4-37DA-45B3-856D-242163AA1505}
